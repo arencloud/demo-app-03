@@ -1,0 +1,7 @@
+site_name: Demo App 03
+nav:
+  - Overview: docs/index.md
+  - Plans: docs/plans.md
+plugins:
+  - techdocs-core
+
